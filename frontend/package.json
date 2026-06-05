@@ -1,0 +1,27 @@
+{
+  "name": "book-scanner-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "vue": "^3.4.27",
+    "nuxt": "3.12.0"
+  },
+  "devDependencies": {
+    "@nuxt/test-utils": "3.12.0",
+    "@vue/test-utils": "^2.4.6",
+    "@types/node": "^20.12.7",
+    "jsdom": "^24.1.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "vitest-environment-nuxt": "1.0.0"
+  }
+}

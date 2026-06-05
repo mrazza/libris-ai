@@ -1,0 +1,19 @@
+# Nuxt dev/build outputs
+.nuxt/
+.output/
+dist/
+
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Vitest Coverage
+coverage/
