@@ -8,5 +8,13 @@ export default defineNuxtConfig({
   },
   modules: [
     '@nuxt/test-utils/module'
-  ]
+  ],
+  app: {
+    head: {
+      title: 'LibrisAI Cataloger',
+      meta: [
+        { name: 'description', content: 'Hands-Free Book Scanner & Cataloging System' }
+      ]
+    }
+  }
 })

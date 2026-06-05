@@ -9,7 +9,7 @@
           </svg>
         </div>
         <div class="logo-text">
-          <h1 class="app-title">Antigravity Book Scanner</h1>
+          <h1 class="app-title">LibrisAI Cataloger</h1>
           <span class="app-subtitle">Fluid Cataloging System</span>
         </div>
       </div>
